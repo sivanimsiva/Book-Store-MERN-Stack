@@ -18,7 +18,8 @@ const Home = () => {
         axios
         .get(`${import.meta.env.VITE_API_URL}/books`)
         .then((response) => {
-            setBooks(response.data.data);
+            console.log(response.data);
+            setBooks(response.data.data || []);
             setLoading(false);
         })
         .catch((error) => {
