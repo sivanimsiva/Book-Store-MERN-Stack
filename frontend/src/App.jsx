@@ -1,5 +1,5 @@
-    import React from "react";
-import { Routes, Route } from "react-router-dom";
+import React from "react";
+import { Routes, Route, Link } from "react-router-dom";
 
 // Pages
 import Home from "./pages/Home";
@@ -11,29 +11,27 @@ import DeleteBook from "./pages/DeleteBook";
 const App = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-100 via-white to-cyan-50">
-      
       {/* Navbar */}
       <header className="bg-white/80 backdrop-blur-md shadow-md border-b border-slate-200 sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          
           <h1 className="text-3xl font-extrabold bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent tracking-wide">
             BookStore
           </h1>
 
           <nav className="flex items-center gap-6">
-            <a
-              href="/"
+            <Link
+              to="/"
               className="text-slate-700 hover:text-cyan-600 font-medium transition duration-300"
             >
               Home
-            </a>
+            </Link>
 
-            <a
-              href="/books/create"
+            <Link
+              to="/books/create"
               className="bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-5 py-2 rounded-xl shadow-md hover:scale-105 hover:shadow-lg transition duration-300"
             >
               + Add Book
-            </a>
+            </Link>
           </nav>
         </div>
       </header>
